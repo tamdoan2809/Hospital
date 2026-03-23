@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Đặt Lịch Khám – MedCare Plus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-icon">✦</span><span class="logo-text">MedCare<em>Plus</em></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Trang Chủ</a></li>
+      <li><a href="services.html">Dịch Vụ</a></li>
+      <li><a href="doctors.html">Bác Sĩ</a></li>
+      <li><a href="about.html">Về Chúng Tôi</a></li>
+      <li><a href="contact.html">Liên Hệ</a></li>
+    </ul>
+    <a href="appointment.html" class="btn-appt">Đặt Lịch Khám</a>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="breadcrumb"><a href="index.html">Trang Chủ</a> / Đặt Lịch Khám</div>
+    <span class="section-tag">Lịch Hẹn Khám Bệnh</span>
+    <h1>Đặt Lịch <em>Dễ Dàng</em></h1>
+    <p>Chọn bác sĩ, chuyên khoa và thời gian phù hợp — chúng tôi sẽ xác nhận trong vòng 15 phút</p>
+  </div>
+</div>
+
+<section class="appt-section">
+  <div class="container">
+    <div class="appt-inner">
+      <div class="appt-info">
+        <span class="section-tag">Quy Trình</span>
+        <h2>Chỉ <em>3 Bước</em> Đơn Giản</h2>
+        <p>Đặt lịch khám trực tuyến tiết kiệm thời gian, tránh chờ đợi và đảm bảo bạn được gặp đúng chuyên gia cần thiết.</p>
+        <div class="appt-steps">
+          <div class="appt-step">
+            <div class="appt-step-num">1</div>
+            <div>
+              <h4>Chọn Chuyên Khoa & Bác Sĩ</h4>
+              <p>Lựa chọn chuyên khoa và bác sĩ phù hợp với tình trạng sức khỏe của bạn.</p>
+            </div>
+          </div>
+          <div class="appt-step">
+            <div class="appt-step-num">2</div>
+            <div>
+              <h4>Điền Thông Tin & Ngày Giờ</h4>
+              <p>Cung cấp thông tin cơ bản và chọn thời gian khám thuận tiện nhất.</p>
+            </div>
+          </div>
+          <div class="appt-step">
+            <div class="appt-step-num">3</div>
+            <div>
+              <h4>Xác Nhận & Đến Khám</h4>
+              <p>Nhận xác nhận qua SMS/email và đến đúng giờ hẹn để được phục vụ tốt nhất.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:32px; padding:24px; background:var(--white); border-radius:var(--radius-md); border:1px solid var(--gray-200);">
+          <p style="font-weight:700; color:var(--navy); margin-bottom:12px;">📞 Cần hỗ trợ ngay?</p>
+          <p style="color:var(--gray-600); font-size:.9rem; margin-bottom:8px;">Gọi hotline miễn phí để được đặt lịch qua điện thoại:</p>
+          <p style="font-size:1.5rem; font-family:var(--font-display); color:var(--blue); font-weight:700;">1800 - 9999</p>
+          <p style="color:var(--gray-400); font-size:.8rem;">Thứ 2 – Chủ Nhật: 7:00 – 20:00 | Cấp cứu: 24/7</p>
+        </div>
+      </div>
+      <div class="appt-form">
+        <h3>📋 Thông Tin Đặt Lịch</h3>
+        <form>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Họ và Tên *</label>
+              <input type="text" placeholder="Nguyễn Văn A" required/>
+            </div>
+            <div class="form-group">
+              <label>Số Điện Thoại *</label>
+              <input type="tel" placeholder="0901 234 567" required/>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="email@example.com"/>
+            </div>
+            <div class="form-group">
+              <label>Ngày Sinh</label>
+              <input type="date"/>
+            </div>
+            <div class="form-group">
+              <label>Chuyên Khoa *</label>
+              <select required>
+                <option value="">-- Chọn chuyên khoa --</option>
+                <option>Khám Tổng Quát</option>
+                <option>Tim Mạch</option>
+                <option>Thần Kinh</option>
+                <option>Nha Khoa</option>
+                <option>Mắt</option>
+                <option>Sản Phụ Khoa</option>
+                <option>Nhi Khoa</option>
+                <option>Cơ Xương Khớp</option>
+                <option>Nội Tiết</option>
+                <option>Vật Lý Trị Liệu</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Bác Sĩ</label>
+              <select>
+                <option value="">-- Bất kỳ bác sĩ nào --</option>
+                <option>GS.TS. Nguyễn Văn An</option>
+                <option>PGS.TS. Trần Thị Lan</option>
+                <option>TS.BS. Lê Minh Khoa</option>
+                <option>TS.BS. Phạm Thị Hoa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Ngày Khám *</label>
+              <input type="date" required/>
+            </div>
+            <div class="form-group">
+              <label>Giờ Khám *</label>
+              <select required>
+                <option value="">-- Chọn giờ --</option>
+                <option>07:00 – 07:30</option>
+                <option>07:30 – 08:00</option>
+                <option>08:00 – 08:30</option>
+                <option>08:30 – 09:00</option>
+                <option>09:00 – 09:30</option>
+                <option>09:30 – 10:00</option>
+                <option>10:00 – 10:30</option>
+                <option>14:00 – 14:30</option>
+                <option>14:30 – 15:00</option>
+                <option>15:00 – 15:30</option>
+                <option>15:30 – 16:00</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Triệu Chứng / Lý Do Khám</label>
+              <textarea placeholder="Mô tả ngắn gọn về triệu chứng hoặc lý do bạn muốn đặt lịch khám..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">Đặt Lịch Ngay →</button>
+          <p style="text-align:center; font-size:.8rem; color:var(--gray-400); margin-top:12px;">Chúng tôi sẽ liên hệ xác nhận trong vòng 15 phút</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-icon">✦</span><span class="logo-text">MedCare<em>Plus</em></span></a>
+        <p>Bệnh viện đa khoa quốc tế hàng đầu Việt Nam.</p>
+        <div class="footer-socials"><a href="#">f</a><a href="#">in</a><a href="#">yt</a></div>
+      </div>
+      <div class="footer-col"><h5>Dịch Vụ</h5><ul><li><a href="services.html">Khám Tổng Quát</a></li><li><a href="services.html">Tim Mạch</a></li></ul></div>
+      <div class="footer-col"><h5>Thông Tin</h5><ul><li><a href="about.html">Về Chúng Tôi</a></li><li><a href="doctors.html">Đội Ngũ Bác Sĩ</a></li></ul></div>
+      <div class="footer-col"><h5>Liên Hệ</h5><ul class="footer-contact"><li>📍 123 Nguyễn Văn Linh, Quận 7</li><li>📞 1800-9999</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 MedCare Plus. Bảo lưu mọi quyền.</p></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
